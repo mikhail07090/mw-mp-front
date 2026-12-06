@@ -7,6 +7,7 @@ const AccountSettingsPage: React.FC = () => {
             <title>Account</title>
         </Helmet>
 
+        <h1>Your account settings</h1>
     </>
 }
 // 
